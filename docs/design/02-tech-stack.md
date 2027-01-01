@@ -356,9 +356,9 @@ Each developer can make their own OAuth app for the local stack (GitHub allows o
 
 ### One-time setup
 
-- **Vercel → Root Directory = `codeAlong`** (the app is not at the repo root)
+- **Vercel → Root Directory = the repo root**
 - **`VITE_SUPABASE_URL` / `VITE_SUPABASE_ANON_KEY`** in Vercel env vars
-- **`pnpm-lock.yaml` committed at the repo root** — Vercel picks the package manager from the lockfile, and Root Directory is `codeAlong`
+- **`pnpm-lock.yaml` committed at the repo root** — Vercel picks the package manager from the lockfile
 - **`vercel.json`** with the SPA rewrite — without it, a refresh on `/s/:id/code` and, critically, **the `/join/:code` QR deep link** both return a Vercel 404:
 
 ```json
